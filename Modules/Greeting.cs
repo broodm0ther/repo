@@ -4,7 +4,9 @@ namespace GitIntegrationLab.Modules
     {
         public string SayHello(string name)
         {
-            return $"Hello, {name}!";
+            if (string.IsNullOrEmpty(name))
+                return "Hello, stranger!";
+            return $"Hello, dear {name}!";
         }
     }
 }
